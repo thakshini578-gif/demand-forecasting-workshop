@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Produced by the pipeline, not stored in Git
+logs/
+*.log
+models/*.pkl
+models/*.joblib
+outputs/*.csv
+data/processed/*.csv
+.pytest_cache/
+.ipynb_checkpoints/

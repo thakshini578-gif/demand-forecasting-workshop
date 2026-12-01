@@ -1,3 +1,4 @@
+# This file stores the configuration settings for the forecasting pipeline.
 """Central place for paths and column names. To use your own dataset, change only this file."""
 
 DATA_RAW_PATH = "data/raw/sales.csv"

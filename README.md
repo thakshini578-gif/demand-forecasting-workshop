@@ -1,5 +1,5 @@
 # VS Code guide: the same Day 1 workflow on a new project
-
+Tested by Thakshini
 Same steps as the workshop (create repo, clone, venv, run, test, branch, 3 commits, pull request, merge, sync), done in VS Code.
 Commands are the same as in the workshop. Windows differences are marked.
 
